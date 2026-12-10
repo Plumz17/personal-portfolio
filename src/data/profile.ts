@@ -37,7 +37,7 @@ export interface Role {
 
 export const experience: Role[] = [
   {
-    org: 'Dinas Kesehatan and Kominfo, Kulon Progo',
+    org: 'Dinas Kesehatan Kominfo Kulon Progo',
     title: 'Intern, online',
     years: 'Sep 2026 to now',
     points: [
