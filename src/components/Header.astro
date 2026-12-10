@@ -332,6 +332,13 @@ const { filters = false } = Astro.props;
       const any = group.querySelector('[data-disc]:not([data-masked])') !== null;
       group.querySelector<HTMLElement>('[data-filter-empty]')?.toggleAttribute('hidden', any);
     });
+    // Selected work tints every other block, counting only the ones on show.
+    let shown = 0;
+    document.querySelectorAll<HTMLElement>('[data-block]').forEach((block) => {
+      const empty = block.querySelector('[data-disc]') && !block.querySelector('[data-disc]:not([data-masked])');
+      const visible = !block.hasAttribute('data-masked') && !empty;
+      block.toggleAttribute('data-tint', visible && shown++ % 2 === 1);
+    });
     document.documentElement.dataset.masks = active.join(' ');
     flags.setTransient('masks-off', active.length === 0);
   }

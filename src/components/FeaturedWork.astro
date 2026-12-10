@@ -1,6 +1,6 @@
 ---
 // Selected work. Each flagship picks its own treatment with `feature` in its
-// content file, so the section has a lead, a supporting record, a dark band
+// content file, so the section has a lead, a supporting record, a result band
 // and a compact pair instead of one repeated row. New flagships default to
 // `pair` and fill pairs two at a time.
 import { Image } from 'astro:assets';
@@ -36,7 +36,7 @@ const href = (p: Project) => url(`work/${p.id}`);
   blocks.map((block) => {
     if (block.kind === 'pair') {
       return (
-        <div class="pair">
+        <div class="pair" data-block>
           {block.items.map((p) => (
             <article class="flag small" data-disc={p.data.disciplines.join(' ')}>
               <a class="flag-link" href={href(p)}>
@@ -94,7 +94,7 @@ const href = (p: Project) => url(`work/${p.id}`);
 
     if (d.feature === 'lead') {
       return (
-        <article class="flag lead" data-disc={d.disciplines.join(' ')}>
+        <article class="flag lead" data-block data-disc={d.disciplines.join(' ')}>
           <a class="flag-link" href={href(p)}>
             <h3>{d.title}</h3>
             <div class="lead-body">
@@ -127,7 +127,7 @@ const href = (p: Project) => url(`work/${p.id}`);
 
     if (d.feature === 'split') {
       return (
-        <article class="flag split" data-disc={d.disciplines.join(' ')}>
+        <article class="flag split" data-block data-disc={d.disciplines.join(' ')}>
           <a class="flag-link" href={href(p)}>
             <div class="split-text">
               <h3>{d.title}</h3>
@@ -158,7 +158,7 @@ const href = (p: Project) => url(`work/${p.id}`);
 
     // band
     return (
-      <article class="flag band" data-disc={d.disciplines.join(' ')}>
+      <article class="flag band" data-block data-disc={d.disciplines.join(' ')}>
         <a class="flag-link" href={href(p)}>
           {d.cover ? (
             <figure class="band-shot">
@@ -219,8 +219,8 @@ const href = (p: Project) => url(`work/${p.id}`);
     transition: letter-spacing 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
   }
 
-  /* Hover: the headline loosens, the screenshot leans in, the second frame
-     rises to meet the first. Small, so the page never jumps. */
+  /* Hover: the headline loosens, the screenshot leans in, and the two frames
+     meet halfway. Small, so the page never jumps. */
   .flag-link:hover h3,
   .flag-link:focus-visible h3 {
     letter-spacing: 0;
@@ -286,10 +286,11 @@ const href = (p: Project) => url(`work/${p.id}`);
     .flag-link:hover .small-shot :global(img) {
       transform: scale(1.035);
     }
-    .frames figure:nth-child(2) {
+    .frames figure {
       transition: margin-top 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
     }
-    .flag-link:hover .frames figure:nth-child(2) {
+    .flag-link:hover .frames figure,
+    .flag-link:focus-visible .frames figure {
       margin-top: clamp(0.75rem, 2.5vw, 2.25rem);
     }
   }
@@ -352,7 +353,6 @@ const href = (p: Project) => url(`work/${p.id}`);
 
   /* ---- Split: title beside two labelled frames ----------------------- */
   .split {
-    border-top: 1px solid var(--rule);
     padding-block: clamp(2.25rem, 5vw, 4rem);
   }
 
@@ -405,31 +405,7 @@ const href = (p: Project) => url(`work/${p.id}`);
 
   /* ---- Band: a result told in two numbers ---------------------------- */
   .band {
-    --ink: #f1eee6;
-    --ink-2: #b9b3a6;
-    --rule: #f1eee6;
-    --paper: #15140f;
-    margin-inline: calc(50% - 50vw);
-    padding: clamp(2.5rem, 6vw, 4.5rem) max(var(--gutter), calc((100vw - var(--max)) / 2));
-    background: #15140f;
-    color: var(--ink);
-  }
-
-  /* A night surface in both themes, so its dots use the night colours. */
-  .band [data-d='games'] {
-    --d: #ff6247;
-  }
-  .band [data-d='software'] {
-    --d: #3fd983;
-  }
-  .band [data-d='ai'] {
-    --d: #8795ff;
-  }
-
-  :global([data-theme='dusk']) .band {
-    --paper: #231d29;
-    --ink-2: #aba2ad;
-    background: #231d29;
+    padding-block: clamp(2.5rem, 6vw, 4.5rem);
   }
 
   .band .flag-link {
@@ -545,13 +521,7 @@ const href = (p: Project) => url(`work/${p.id}`);
     grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
     gap: clamp(1.5rem, 4vw, 3.5rem);
     align-items: start;
-    border-top: 1px solid var(--rule);
-    padding-block: clamp(2.5rem, 6vw, 4.5rem) clamp(1rem, 3vw, 2rem);
-  }
-
-  /* The band's own edge already separates it from what follows. */
-  .band + .pair {
-    border-top: 0;
+    padding-block: clamp(2.5rem, 6vw, 4.5rem);
   }
 
   /* Both projects filtered out: drop the empty row and its rule. */

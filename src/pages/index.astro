@@ -4,6 +4,7 @@ import Base from '../layouts/Base.astro';
 import WalkStrip from '../components/WalkStrip.astro';
 import FeaturedWork from '../components/FeaturedWork.astro';
 import MaskBar from '../components/MaskBar.astro';
+import GraphicDesign from '../components/GraphicDesign.astro';
 import { DISCIPLINES, DISCIPLINE_KEYS, url } from '../lib/site';
 import { awards, experience, leadership, profile, skills } from '../data/profile';
 import { archive } from '../data/archive';
@@ -55,6 +56,7 @@ const count = (d: string) => all.filter((p) => (p.data.disciplines as string[]).
     <MaskBar />
 
     <FeaturedWork items={flagships} />
+    <GraphicDesign />
     <p class="empty" data-filter-empty hidden>
       Every mask that applies here is off, so nothing exists. Press <kbd class="key">1</kbd> <kbd class="key">2</kbd>
       <kbd class="key">3</kbd> to bring work back.

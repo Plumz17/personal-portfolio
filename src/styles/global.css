@@ -245,6 +245,13 @@ p {
   border-color: var(--d);
 }
 
+/* A tinted block in Selected work, its colour running to both screen edges. */
+[data-block][data-tint] {
+  background: var(--paper-2);
+  box-shadow: 0 0 0 100vmax var(--paper-2);
+  clip-path: inset(0 -100vmax);
+}
+
 /* Elements hidden by the discipline filter. */
 [data-masked] {
   display: none !important;
