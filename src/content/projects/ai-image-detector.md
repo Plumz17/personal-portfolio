@@ -10,8 +10,8 @@ role: Team lead, backend and evaluation
 team: Team of 6
 stack: [Python, FastAPI, PyTorch, scikit-learn, React, Vite, Docker]
 share:
-  mine: 28
-  total: 47
+  mine: 31
+  total: 56
   unit: commits
   note: Reference backend, API contract, web app skeleton and all evaluation are mine. The slim server and mobile app are a teammate's; the model comes from a thesis.
 stats:
@@ -40,7 +40,7 @@ We were handed a trained research model in a notebook. The project was turning t
 
 - **The reference backend**: a FastAPI service with `/health` and `/predict`, upload validation, rate limiting, CORS, structured errors and a Docker image.
 - **The API contract** the web and mobile teams built against.
-- **The web app skeleton** in React, and later its paste support and plain-language results.
+- **The web app skeleton** in React, and later its paste support, plain-language results, sources section and micro-animations.
 - **The evaluation harness**: scripts that generate degraded copies of a test set, run every image five times and summarise the confusion matrix.
 
 ## Engineering notes

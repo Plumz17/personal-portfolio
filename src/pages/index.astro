@@ -5,7 +5,7 @@ import WalkStrip from '../components/WalkStrip.astro';
 import FeaturedWork from '../components/FeaturedWork.astro';
 import MaskBar from '../components/MaskBar.astro';
 import { DISCIPLINES, DISCIPLINE_KEYS, url } from '../lib/site';
-import { awards, leadership, profile, skills } from '../data/profile';
+import { awards, experience, leadership, profile, skills } from '../data/profile';
 import { archive } from '../data/archive';
 
 const all = await getCollection('projects');
@@ -88,6 +88,30 @@ const count = (d: string) => all.filter((p) => (p.data.disciplines as string[]).
       }
     </ul>
     <p class="empty" data-filter-empty hidden>Nothing here matches the masks that are on.</p>
+  </section>
+
+  <section class="section wrap" id="experience">
+    <div class="section-head">
+      <h2>Experience</h2>
+    </div>
+    <div class="roles">
+      {
+        experience.map((role) => (
+          <article class="role">
+            <p class="label">{role.years}</p>
+            <div>
+              <h3>{role.title}</h3>
+              <p class="role-org">{role.org}</p>
+              <ul>
+                {role.points.map((point) => (
+                  <li>{point}</li>
+                ))}
+              </ul>
+            </div>
+          </article>
+        ))
+      }
+    </div>
   </section>
 
   <section class="section wrap" id="leadership">

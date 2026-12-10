@@ -1,8 +1,8 @@
 ---
 title: Ocean Laundry
 tagline: A laundry pickup and delivery platform for customers, couriers and outlet staff, built contract-first from one OpenAPI file. I owned the contract.
-tier: project
-order: 2
+tier: flagship
+order: 6
 disciplines: [software]
 year: '2026'
 context: Platform-based Software Development course, UGM
@@ -17,7 +17,16 @@ links:
   - { label: Live app, href: 'https://ocean-laundry-eosin.vercel.app/' }
   - { label: Source on GitHub, href: 'https://github.com/AjiPratama53/ocean-laundry' }
 credits: Service deployment, configuration and migrations, most of the web client, and the mock server are teammates' work.
+cover: ../../assets/shots/ocean-laundry/cover.png
+coverAlt: 'An Ocean Laundry order page showing it is being washed, with package, pickup address, weight and total, filled with sample data.'
+gallery:
+  - src: ../../assets/shots/ocean-laundry/queue.png
+    alt: 'The staff order list with four sample orders at different stages.'
+    caption: 'The staff order list, with sample orders.'
+    beside: What I built
 status: Deployed
+hook: Charge once, even on a retry
+feature: pair
 ---
 
 ## What it is

@@ -35,6 +35,19 @@ export interface Role {
   points: string[];
 }
 
+export const experience: Role[] = [
+  {
+    org: 'Dinas Kesehatan and Kominfo, Kulon Progo',
+    title: 'Intern, online',
+    years: 'Sep 2026 to now',
+    points: [
+      'Help design AMANPangan, a web app that moves the health office’s food-quality checks off paper forms and collects reports of problems with food.',
+      'Co-wrote the software requirements specification and co-designed the entity relationship diagram, the API and the user flow diagrams.',
+      'The team of six designed it to keep working offline, trace each report back to its batch and show 57 kitchens on one dashboard.',
+    ],
+  },
+];
+
 export const leadership: Role[] = [
   {
     org: 'KOMATIK UGM',
