@@ -4,16 +4,19 @@ repeatable: "true"
 triggers:
   - talk-wei
 flags:
+  - met-wei
+  - met-someone
 ---
 
 # Start
 
 | Portrait                                   | Dialogue                                                                 | Tags    |
 | ------------------------------------------ | ------------------------------------------------------------------------ | ------- |
-| ![[wei_happy.png\|Detective Wei]]          | GOOD MORNING, VISITOR!                                                   | #right  |
+| ![[wei_happy.png\|Detective Wei]]          | GOOD MORNING, VISITOR!                                                   | #right #requires/not-met-wei |
+| ![[wei_happy.png\|Detective Wei]] | THE VISITOR RETURNS TO THE SCENE! | #right #requires/met-wei |
 | ![[wei_happy.png\|Detective Wei]]          | I AM DETECTIVE WEI QING-TIAN FROM THE NAVAPORT POLICE DEPARTMENT!        | #right  |
 | ![[wei_neutral.png\|Detective Wei]]        | A GOOD DETECTIVE SEARCHES EVERYTHING! PRESS **/** AND YOU CAN TOO!       | #right  |
-|                                            | Open the search. → #Go \|terminal\| <br>What can I search for? → #How <br>Am I a suspect? → #Suspect {wei-suspect} <br>Carry on, detective. → #Bye | #choice |
+|                                            | Open the search. → #Go \|terminal\| <br>What can I search for? → #How <br>Am I a suspect? → #Suspect {wei-suspect} <br>Sarah says you're loud. → #Sarah [met-sarah]<br>Have you met the inspector? → #Krishna [met-krishna]<br>Jenny's looking into things. → #Jenny [met-jenny]<br>I've seen the image detector. → #Detector [seen-ai-image-detector]<br>Carry on, detective. → #Bye | #choice |
 
 # How
 
@@ -64,3 +67,31 @@ flags:
 | ------------------------------------ | ------------------------------------------------------------ | ------ |
 | ![[wei_happy.png\|Detective Wei]]    | A CONFESSION! CASE CLOSED!                                   | #right |
 | ![[wei_confused.png\|Detective Wei]] | …WHAT WAS THE CRIME AGAIN?                                   | #right |
+
+# Sarah
+
+| Portrait | Dialogue | Tags |
+| --- | --- | --- |
+| ![[wei_confused.png\|Detective Wei]] | LOUD? | #right |
+| ![[wei_happy.png\|Detective Wei]] | I PREFER THE TERM THOROUGHLY AUDIBLE! | #right |
+
+# Krishna
+
+| Portrait | Dialogue | Tags |
+| --- | --- | --- |
+| ![[wei_neutral.png\|Detective Wei]] | A FELLOW INSPECTOR! WE INSPECTED EACH OTHER. IT TOOK ALL AFTERNOON! | #right |
+| ![[wei_confused.png\|Detective Wei]] | THE INSPECTOR SAID MY DESK WAS A VIOLATION. | #right |
+
+# Jenny
+
+| Portrait | Dialogue | Tags |
+| --- | --- | --- |
+| ![[wei_confused.png\|Detective Wei]] | JENNY? ASKING QUESTIONS? THAT IS MY JOB! | #right |
+| ![[wei_happy.png\|Detective Wei]] | I SHALL ASK QUESTIONS ABOUT THEIR QUESTIONS! | #right |
+
+# Detector
+
+| Portrait | Dialogue | Tags |
+| --- | --- | --- |
+| ![[wei_happy.png\|Detective Wei]] | A MACHINE THAT TELLS A REAL PHOTO FROM A FAKE ONE! I WANT TEN! | #right |
+| ![[wei_neutral.png\|Detective Wei]] | IT ALSO SHOWS WHERE IT STOPS WORKING. AN HONEST WITNESS! | #right |
