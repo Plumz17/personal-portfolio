@@ -111,6 +111,12 @@ const config = {
     background: #030404;
     cursor: pointer;
     touch-action: pan-y;
+    /* Phones otherwise wash the whole scene blue on tap (the browser's tap
+       highlight) or on long press (selection and the image callout). */
+    -webkit-tap-highlight-color: transparent;
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-touch-callout: none;
   }
 
   .stage:focus-visible {
