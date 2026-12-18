@@ -135,4 +135,6 @@ export const skills: { group: string; items: string[] }[] = [
   { group: 'Game', items: ['Godot 4', 'Unity', 'State machines', 'Dialogue systems', 'Game UI', 'Pixel art'] },
   { group: 'Software', items: ['FastAPI', 'React', 'Docker', 'REST APIs', 'Git', 'GitHub Actions', 'Testing'] },
   { group: 'AI / ML', items: ['scikit-learn', 'PyTorch', 'TensorFlow', 'OpenCV', 'Transformers', 'librosa'] },
+  { group: 'Design', items: ['Figma', 'Canva', 'Clip Studio Paint'] },
+  { group: 'Office', items: ['Google Docs', 'Google Sheets', 'Google Slides'] },
 ];
