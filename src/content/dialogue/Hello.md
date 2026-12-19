@@ -14,7 +14,7 @@ flags:
 | ![[dorothy_neutral.png]]      | Heya! Name's Dorothy! I'm from Archives, over in *Truths Astray*.                           | #left   |
 | ![[dorothy_happy.png]]        | Every line I say is a row in a Markdown table. Anders wrote the system that reads them out~ | #left   |
 | ![[dorothy_neutral.png]]      | Sooo… Anders builds three kinds of thing. Whatcha here for?                                 | #left   |
-|                               | Games. → #Games \|filter=games\| <br>Software. → #Software \|filter=software\| <br>AI and machine learning. → #AI \|filter=ai\| <br>All of it. → #All | #choice |
+|                               | Games. → #Games \|filter=games\| <br>Software. → #Software \|filter=software\| <br>AI and machine learning. → #AI \|filter=ai\| <br>All of it. → #All <br>I'm here about KKN. → #KKN | #choice |
 
 # Games
 
@@ -42,6 +42,13 @@ flags:
 | Portrait                 | Dialogue                                                                                    | Tags  |
 | ------------------------ | ------------------------------------------------------------------------------------------- | ----- |
 | ![[dorothy_neutral.png]] | Greedy. I like it! All three masks stay on. Keys **1**, **2** and **3** toggle 'em. → #Tips | #left |
+
+# KKN
+
+| Portrait | Dialogue | Tags |
+| --- | --- | --- |
+| ![[dorothy_happy.png]] | Ooh, **KKN**! Off to help a community for a while? Pack snacks. | #left |
+| ![[dorothy_neutral.png]] | Anders can help a team with documents, admin or publication design. The posters are on the home page, under Graphic design. → #Tips | #left |
 
 # Tips
 

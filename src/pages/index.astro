@@ -211,10 +211,13 @@ const count = (d: string) => all.filter((p) => (p.data.disciplines as string[]).
     <p class="label">I'm looking for internships and roles in game programming, software engineering, or AI and NLP.</p>
     <a class="mail" href={`mailto:${profile.email}`}>{profile.email}</a>
     <ul class="links">
+      <li>
+        <a class="btn direct" href={`mailto:${profile.email}`}>Email</a>
+      </li>
       {
         profile.links.map((link) => (
           <li>
-            <a class="btn" href={link.href}>
+            <a class:list={['btn', { direct: link.direct }]} href={link.href}>
               {link.label} <span aria-hidden="true">↗</span>
             </a>
           </li>
@@ -551,6 +554,16 @@ const count = (d: string) => all.filter((p) => (p.data.disciplines as string[]).
   .mail:hover {
     text-decoration: underline;
     text-decoration-thickness: 0.06em;
+  }
+
+  .direct {
+    background: var(--ink);
+    color: var(--paper);
+  }
+
+  .direct:hover {
+    background: transparent;
+    color: var(--ink);
   }
 
   .links {

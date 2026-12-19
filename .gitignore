@@ -29,5 +29,7 @@ Thumbs.db
 /DESIGN.md
 /PRODUCT.md
 
-# Updated CV: holds a phone number, so it stays local.
+# CV sources and Canva exports. The site uses src/assets/design/cv-kkn.webp.
 /cv/
+/src/assets/design/CV.png
+/src/assets/design/Curriculum Vitae*.png

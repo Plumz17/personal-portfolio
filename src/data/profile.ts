@@ -6,10 +6,12 @@ export const profile = {
   role: 'Game programmer and software engineer',
   location: 'Yogyakarta, Indonesia',
   email: 'andersemtan@gmail.com',
+  // `direct` links are ways to message Anders; they get a filled button in Contact.
   links: [
-    { label: 'GitHub', href: 'https://github.com/Plumz17', handle: 'Plumz17' },
-    { label: 'itch.io', href: 'https://plumz17.itch.io/', handle: 'plumz17' },
-    { label: 'LinkedIn', href: 'https://www.linkedin.com/in/anderstan/', handle: 'anderstan' },
+    { label: 'WhatsApp', href: 'https://wa.me/6288740033220', handle: '+62 887-4003-3220', direct: true },
+    { label: 'GitHub', href: 'https://github.com/Plumz17', handle: 'Plumz17', direct: false },
+    { label: 'itch.io', href: 'https://plumz17.itch.io/', handle: 'plumz17', direct: false },
+    { label: 'LinkedIn', href: 'https://www.linkedin.com/in/anderstan/', handle: 'anderstan', direct: false },
   ],
   education: [
     {
@@ -51,7 +53,7 @@ export const experience: Role[] = [
 export const leadership: Role[] = [
   {
     org: 'KOMATIK UGM',
-    title: 'Head of Game Development Division',
+    title: 'Head of GaM-LAB (Game Development Division)',
     years: '2025 to 2026',
     points: [
       'Lead the division: plan the programme, run learning sessions and oversee several game projects at once.',

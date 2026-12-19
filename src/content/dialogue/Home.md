@@ -12,13 +12,22 @@ flags:
 | Portrait                 | Dialogue             | Tags    |
 | ------------------------ | -------------------- | ------- |
 | ![[dorothy_neutral.png]] | What's up? Where to? | #left   |
-|                          | The game you're from. → #Go \|go=/work/truths-astray\| <br>Everything Anders has made. → #Go \|go=/archive\| <br>How do I search? → #Search <br>Show all three disciplines. → #Reset \|filter=all\| <br>I met someone in the hall. → #People [met-someone]<br>Guess what I read. → #Read<br>Tell me a secret. → #Secret <br>Stop popping up. → #Mute {guide-muted} <br>Nothing much. → #Bye | #choice |
+|                          | The game you're from. → #Go \|go=/work/truths-astray\| <br>Everything Anders has made. → #Go \|go=/archive\| <br>How do I search? → #Search <br>Show all three disciplines. → #Reset \|filter=all\| <br>I met someone in the hall. → #People [met-someone]<br>Guess what I read. → #Read<br>I'm here about KKN. → #KKN<br>Tell me a secret. → #Secret <br>Stop popping up. → #Mute {guide-muted} <br>Nothing much. → #Bye | #choice |
 
 # Go
 
 | Portrait               | Dialogue  | Tags  |
 | ---------------------- | --------- | ----- |
 | ![[dorothy_happy.png]] | This way~ | #left |
+
+# KKN
+
+| Portrait | Dialogue | Tags |
+| --- | --- | --- |
+| ![[dorothy_happy.png]] | Ooh, **KKN**! Kuliah Kerja Nyata. UGM packs its students off to go help a community. | #left |
+| ![[dorothy_neutral.png]] | Anders can help a team with documents, admin or publication design. | #left |
+| ![[dorothy_happy.png]] | Someone who *likes* paperwork! I'd have hired them for Archives~ | #left |
+|  | Show me the design work. → #Go \|scroll=graphic-design\| <br>How do I reach Anders? → #Go \|scroll=contact\| <br>Good to know. → #Bye | #choice |
 
 # Search
 
