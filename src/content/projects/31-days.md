@@ -1,12 +1,12 @@
 ---
 title: 31 Days
-tagline: A school-life RPG with turn-based dungeon combat, built almost single-handed in Unity over one summer.
+tagline: A school-life RPG with turn-based dungeon combat. I led a team of three and built most of it in Unity over one summer.
 tier: flagship
 order: 2
 disciplines: [games]
 year: '2025'
 context: GEMASTIK XVIII entry, Game Development division
-role: Programmer, writer, artist
+role: Team lead, programmer, writer, artist
 team: Team of 4
 stack: [Unity, C#, ScriptableObjects, Timeline, URP 2D]
 share:
